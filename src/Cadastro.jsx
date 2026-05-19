@@ -34,8 +34,13 @@ function App() {
       <input type="passoword" placeholder='Senha'/>
       </div> 
 
-      <button>Entrar</button>
-      <p>Não tem conta? <a href="http://">Criar</a></p>
+      <button onClick={() => navigate('/listagem')}>
+        Cadastrar
+      </button>
+
+      <p>
+        Já tem conta? <Link to="/">Entrar</Link>
+      </p>
       </div>
 
 

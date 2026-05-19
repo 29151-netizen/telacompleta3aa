@@ -54,6 +54,11 @@ return(
                 <td>📝</td>
                 <td>🗑️</td>
             </tr>
+            
+            <button onClick={() => navigate('/')}>
+                Voltar para Login
+            </button>
+
         </table>
     </main>
 
